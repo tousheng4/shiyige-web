@@ -1,0 +1,3 @@
+写任何代码前必须完整阅读architecture.md
+写任何代码前必须完整阅读design.md
+每完成一个重大功能后，必须更新progress.md

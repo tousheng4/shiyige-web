@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash:*)",
+      "Bash(xargs cat:*)",
+      "Bash(docker compose:*)",
+      "Bash(mv shangguji:*)",
+      "Bash(powershell:*)",
+      "Bash(uv run:*)",
+      "Bash(uv sync:*)",
+      "Bash(curl -s http://localhost:8000/docs)",
+      "Bash(curl:*)",
+      "Bash(pkill -f \"uvicorn main:app\")",
+      "Bash(pkill -f \"uvicorn\")",
+      "Bash(mysql:*)",
+      "Bash(python -c \"import sys,json; print\\(json.dumps\\(json.load\\(sys.stdin\\), indent=2\\)\\)\")",
+      "Bash(python:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}
